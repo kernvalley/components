@@ -1,7 +1,9 @@
 import { red, green, gray } from '@aegisjsproject/styles/palette/bootstrap.js';
 
 export default `:host {
-	display: block;
+	&:not([popover]) {
+		display: block;
+	}
 }
 
 .no-border {

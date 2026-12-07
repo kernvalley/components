@@ -20,7 +20,6 @@ const DATETIME_FORMAT = {
 
 const STYLES = `
 	:host {
-		display: block;
 		border-radius: 8px;
 		padding: 0.6em;
 		line-height: 1.5;
@@ -28,6 +27,10 @@ const STYLES = `
 		overflow: auto;
 		background-color: ${light[0]};
 		color: ${dark[3]};
+
+		&:not([popover]) {
+			display: block;
+		}
 	}
 
 	:host([theme="light"]) {
