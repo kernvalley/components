@@ -30,7 +30,6 @@ function getWFDLink(path, params) {
 
 const STYLES = `
 	:host {
-		display: block;
 		width: 100%;
 		height: 350px;
 		padding: 4px;
@@ -44,6 +43,10 @@ const STYLES = `
 		box-shadow: rgba(0, 0, 0, 0.2) 0px 2px 10px 0px;
 		line-height: 1.8;
 		font-family: system-ui;
+
+		&:not([popover]) {
+			display: block;
+		}
 	}
 
 	* {

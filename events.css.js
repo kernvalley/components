@@ -1,7 +1,6 @@
 import { gray } from '@shgysk8zer0/jss/palette/bootstrap.js';
 
 export default `:host {
-	display: block;
 	text-align: initial;
 	line-height: 1.3;
 	border-width: 1px;
@@ -11,6 +10,10 @@ export default `:host {
 	box-sizing: border-box;
 	overflow: auto;
 	padding: 4px 12px;
+
+	&:not([popover]) {
+		display: block;
+	}
 }
 
 .event {
