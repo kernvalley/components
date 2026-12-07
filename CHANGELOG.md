@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v2.0.14] - 2026-12-07
+
+### Fixed
+- Do not set `display: block` if elements are `[popover]`
+
 ## [v2.0.13] - 2026-10-08
 
 ### Fixed
